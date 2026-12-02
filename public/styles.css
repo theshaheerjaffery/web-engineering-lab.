@@ -96,7 +96,6 @@
   }
 
   nav a {
-    display: inline-block;
     padding: 12px;
   }
 
@@ -144,6 +143,33 @@
 
   svg {
     color: var(--color-accent);
+  }
+
+  /* Lab 04 - Task 1: Flex Header */
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space);
+    padding-block-end: var(--space);
+    border-block-end: 1px solid var(--color-border);
+  }
+
+  /* Task 2: Flex Navigation */
+  nav ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Task 3: Flex Figure */
+  figure {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
   }
 }
 

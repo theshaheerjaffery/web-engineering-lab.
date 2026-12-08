@@ -6,6 +6,8 @@ export default [
     languageOptions: {
       globals: {
         document: "readonly",
+        console: "readonly",
+        setTimeout: "readonly",
       },
     },
   },
